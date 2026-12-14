@@ -1,0 +1,154 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-ink-50 font-sans text-ink-900;
+  }
+
+  ::selection {
+    @apply bg-brand-200 text-brand-950;
+  }
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-ink-200/80 bg-white shadow-card;
+  }
+
+  .card-flat {
+    @apply rounded-2xl border border-ink-200/80 bg-white;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-[13px] font-semibold transition-colors focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-500/15 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply btn bg-brand-800 text-white hover:bg-brand-900;
+  }
+
+  .btn-dark {
+    @apply btn bg-ink-950 text-white hover:bg-ink-900;
+  }
+
+  .btn-outline {
+    @apply btn border border-ink-200 bg-white text-ink-700 hover:border-ink-300 hover:bg-ink-50;
+  }
+
+  .btn-ghost {
+    @apply btn text-ink-600 hover:bg-ink-100 hover:text-ink-900;
+  }
+
+  .btn-danger {
+    @apply btn bg-rose-600 text-white hover:bg-rose-700;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-ink-200 bg-white px-3 py-2 text-[13px] text-ink-900 placeholder:text-ink-400 transition focus:border-brand-500 focus:outline-none focus:ring-4 focus:ring-brand-500/10;
+  }
+
+  .label {
+    @apply mb-1 block text-[10px] font-semibold uppercase tracking-[0.1em] text-ink-400;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[10px] font-semibold tracking-wide;
+  }
+
+  .table-base {
+    @apply w-full border-collapse text-left text-[13px];
+  }
+
+  .th {
+    @apply whitespace-nowrap border-b border-ink-200 bg-ink-50 px-4 py-2.5 text-[10px] font-semibold uppercase tracking-[0.08em] text-ink-400;
+  }
+
+  .td {
+    @apply border-b border-ink-100 px-4 py-3 align-middle text-ink-700;
+  }
+
+  .nav-item {
+    @apply flex items-center gap-2.5 rounded-md px-3 py-2 text-[13px] font-medium text-white/60 transition hover:bg-white/[.06] hover:text-white;
+  }
+
+  .nav-item-active {
+    @apply bg-white/[.08] font-semibold text-white shadow-[inset_2px_0_0_#dfa67d];
+  }
+
+  .stat-value {
+    @apply font-display text-[28px] font-semibold leading-none tracking-tight text-ink-950;
+  }
+
+  .section-title {
+    @apply font-display text-[18px] font-semibold leading-tight text-ink-950;
+  }
+
+  .kbd {
+    @apply rounded-md border border-ink-200 bg-ink-50 px-1.5 py-0.5 font-mono text-[10px] font-semibold text-ink-500;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+/* Subtle texture for print watermark if needed */
+.dot-grid {
+  background-image: none;
+}
+
+@media print {
+  body {
+    background: #fff !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-area {
+    display: block !important;
+  }
+
+  .print-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+  }
+
+  @page a4 {
+    size: A4;
+    margin: 10mm;
+  }
+
+  @page thermal {
+    size: 80mm auto;
+    margin: 3mm;
+  }
+
+  .print-a4 {
+    page: a4;
+  }
+
+  .print-thermal {
+    page: thermal;
+  }
+}

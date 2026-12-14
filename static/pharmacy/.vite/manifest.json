@@ -1,0 +1,43 @@
+{
+  "_charts-C_YhhbaI.js": {
+    "file": "assets/charts-C_YhhbaI.js",
+    "name": "charts",
+    "imports": [
+      "_react-D3TxCxP-.js"
+    ]
+  },
+  "_motion-BlpSiW7F.js": {
+    "file": "assets/motion-BlpSiW7F.js",
+    "name": "motion",
+    "imports": [
+      "_query-D-moic4X.js",
+      "_react-D3TxCxP-.js"
+    ]
+  },
+  "_query-D-moic4X.js": {
+    "file": "assets/query-D-moic4X.js",
+    "name": "query",
+    "imports": [
+      "_react-D3TxCxP-.js"
+    ]
+  },
+  "_react-D3TxCxP-.js": {
+    "file": "assets/react-D3TxCxP-.js",
+    "name": "react"
+  },
+  "index.html": {
+    "file": "assets/index-ow_tYCns.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_query-D-moic4X.js",
+      "_react-D3TxCxP-.js",
+      "_motion-BlpSiW7F.js",
+      "_charts-C_YhhbaI.js"
+    ],
+    "css": [
+      "assets/index-LYUPSyp_.css"
+    ]
+  }
+}
